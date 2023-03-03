@@ -1,0 +1,23 @@
+# Installing and Configuring Security Onion
+![Screenshot from 2023-03-03 15-10-05](https://user-images.githubusercontent.com/16946136/222826775-8960d62e-bb55-40cf-9c5f-26af57ebf41c.png)
+![Screenshot from 2023-03-03 15-13-36](https://user-images.githubusercontent.com/16946136/222826779-59a0117b-7302-4b3a-b16c-52f3dd575781.png)
+![Screenshot from 2023-03-03 15-17-22](https://user-images.githubusercontent.com/16946136/222826783-a2905821-1987-4c1f-936a-bf76e109887c.png)
+![Screenshot from 2023-03-03 15-17-46](https://user-images.githubusercontent.com/16946136/222826786-9fc5ce10-2fb4-4a5b-aa94-904dbd14a385.png)
+![Screenshot from 2023-03-03 15-18-05](https://user-images.githubusercontent.com/16946136/222826788-79f2f57b-f5b0-481c-bf9f-bed0b724b6eb.png)
+![Screenshot from 2023-03-03 15-19-23](https://user-images.githubusercontent.com/16946136/222826792-aaed0ab0-d332-42ae-8cca-00f39a1e31d5.png)
+![Screenshot from 2023-03-03 15-25-47](https://user-images.githubusercontent.com/16946136/222826796-d391d10e-af1f-4c2d-b094-f4bacc666a29.png)
+![Screenshot from 2023-03-03 15-26-12](https://user-images.githubusercontent.com/16946136/222826801-6b754e6a-33f4-46c1-90b7-3aad54e67c1b.png)
+![Screenshot from 2023-03-03 15-26-24](https://user-images.githubusercontent.com/16946136/222826803-af6e6f45-ff0d-46eb-ab59-b7f029c60c37.png)
+![Screenshot from 2023-03-03 15-26-43](https://user-images.githubusercontent.com/16946136/222826806-100cca0d-48c6-49e3-9649-d35acef187e9.png)
+![Screenshot from 2023-03-03 15-27-33](https://user-images.githubusercontent.com/16946136/222826815-444cb7f2-1052-4125-83f0-03f742471a85.png)
+![Screenshot from 2023-03-03 15-28-23](https://user-images.githubusercontent.com/16946136/222826823-92eff7f6-fa60-4ca6-857d-bce22dba6590.png)
+![Screenshot from 2023-03-03 15-28-32](https://user-images.githubusercontent.com/16946136/222826828-6d0917be-dfbd-4da2-bab1-5988414dad06.png)
+![Screenshot from 2023-03-03 15-28-43](https://user-images.githubusercontent.com/16946136/222826833-25128e11-82d7-478e-9cdb-5a4e824c9cfe.png)
+![Screenshot from 2023-03-03 15-28-59](https://user-images.githubusercontent.com/16946136/222826838-047a3338-13b4-4789-bf6e-3408d5e967c7.png)
+![Screenshot from 2023-03-03 15-29-20](https://user-images.githubusercontent.com/16946136/222826846-c71d5e65-3d24-4118-aafb-b581307eb521.png)
+![Screenshot from 2023-03-03 15-30-38](https://user-images.githubusercontent.com/16946136/222826893-d1b62cb1-fa33-4227-9271-d79253c92c72.png)
+![Screenshot from 2023-03-03 15-30-51](https://user-images.githubusercontent.com/16946136/222826921-00836958-11d2-49f5-9256-ab6388af4cc0.png)
+![Screenshot from 2023-03-03 15-31-31](https://user-images.githubusercontent.com/16946136/222826934-eb3a258a-9ce8-4f15-8169-47f915021b9c.png)
+![Screenshot from 2023-03-03 15-39-42](https://user-images.githubusercontent.com/16946136/222826945-1d5e6b71-e70f-4d95-a0e4-bbcc5a14ba0b.png)
+
+
