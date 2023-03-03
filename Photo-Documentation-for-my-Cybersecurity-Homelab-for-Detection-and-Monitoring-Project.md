@@ -1,6 +1,4 @@
-# Photo Documentation for my Cybersecurity Homelab for Detection and Monitoring Project:
-
-## Installing and Configuring pfSense Firewall
+# Installing and Configuring pfSense Firewall
 ![Screenshot from 2023-03-03 14-04-32](https://user-images.githubusercontent.com/16946136/222813512-a9a7ad0e-b0d0-4c2c-9855-85542d518353.png)
 ![Screenshot from 2023-03-03 14-04-48](https://user-images.githubusercontent.com/16946136/222813596-b1e7c7cf-47a5-4ffd-ac8b-63448cbb6999.png)
 ![Screenshot from 2023-03-03 14-05-34](https://user-images.githubusercontent.com/16946136/222813603-263540ce-df53-4d26-b32c-5af3e98d61c2.png)
