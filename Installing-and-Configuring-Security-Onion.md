@@ -21,3 +21,7 @@
 ![Screenshot from 2023-03-03 15-39-42](https://user-images.githubusercontent.com/16946136/222826945-1d5e6b71-e70f-4d95-a0e4-bbcc5a14ba0b.png)
 
 
+![Screenshot from 2023-03-03 16-25-26](https://user-images.githubusercontent.com/16946136/222832792-210a5293-ad5a-4366-99a4-adaafa63e3ea.png)
+![Screenshot from 2023-03-03 16-26-50](https://user-images.githubusercontent.com/16946136/222832798-e9061dc7-e884-46d4-a965-115063e3ecfa.png)
+![Screenshot from 2023-03-03 16-28-38](https://user-images.githubusercontent.com/16946136/222832808-42bcd8b4-becc-4b3d-bf51-52ed107374c8.png)
+
