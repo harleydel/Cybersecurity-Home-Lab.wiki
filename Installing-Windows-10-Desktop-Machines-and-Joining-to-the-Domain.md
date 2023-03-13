@@ -1,0 +1,13 @@
+# Installing Windows 10 Desktop Machines and Joining to the Domain
+![Screenshot from 2023-03-13 16-15-04](https://user-images.githubusercontent.com/16946136/224835574-808d96b4-aa98-4b4f-bf18-74ba1cc3e84b.png)
+![Screenshot from 2023-03-13 16-15-51](https://user-images.githubusercontent.com/16946136/224835578-035f40cb-2d4e-4bc7-a524-3e2a9f1ddd3d.png)
+![Screenshot from 2023-03-13 16-15-58](https://user-images.githubusercontent.com/16946136/224835579-45688478-0ea9-4abc-bebc-1a53c6470f4d.png)
+![Screenshot from 2023-03-13 16-17-34](https://user-images.githubusercontent.com/16946136/224835581-c43843ef-3ed1-440c-bf99-9163046bf809.png)
+![Screenshot from 2023-03-13 16-22-13](https://user-images.githubusercontent.com/16946136/224835582-a8df5f2f-13d1-46e8-8927-66a7b96e1d34.png)
+![Screenshot from 2023-03-13 16-35-52](https://user-images.githubusercontent.com/16946136/224835583-277bb4df-2216-4cb4-8c38-4eb3fa45c509.png)
+![Screenshot from 2023-03-13 16-36-11](https://user-images.githubusercontent.com/16946136/224835584-b6391d31-732e-499a-8b5a-d38a325b6469.png)
+![Screenshot from 2023-03-13 16-36-30](https://user-images.githubusercontent.com/16946136/224835585-b32a2a74-f821-43cf-b0c2-51f59164ff18.png)
+![Screenshot from 2023-03-13 16-36-48](https://user-images.githubusercontent.com/16946136/224835589-b348c4e3-f9a9-439c-9cba-709e71e21ccb.png)
+![Screenshot from 2023-03-13 17-00-11](https://user-images.githubusercontent.com/16946136/224835590-0e985211-0cb9-4ed0-86c2-eadfe2cb52e5.png)
+![Screenshot from 2023-03-13 17-00-49](https://user-images.githubusercontent.com/16946136/224835592-ed56df02-678d-4352-b1d9-5581023f7e11.png)
+![Screenshot from 2023-03-13 17-09-08](https://user-images.githubusercontent.com/16946136/224835593-de07b1d8-0988-4cf6-924f-b903f0ae3c89.png)
